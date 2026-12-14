@@ -249,6 +249,20 @@ main#site-root {
     background: #fff9ec;
   }
 }
+
+@media screen and (max-width: 620px) {
+  .box-rollen-inschrijven-documenten- {
+    mask:
+      linear-gradient(to right, #0000 0px, #000 100px),
+      linear-gradient(to left, #000 0px, #0000 100px);
+    mask-composite: exclude;
+    padding-left: 75px;
+    padding-right: 75px;
+  }
+  header {
+    position: static !important;
+  }
+}
 header {
   position: sticky;
   top: 0;
@@ -290,8 +304,8 @@ header {
     display: flex;
     align-items: center;
     gap: 4px;
-    flex-wrap: wrap;
-    overflow-x: auto;
+    flex-wrap: nowrap;
+    overflow-x: scroll;
     max-width: 100%;
     scrollbar-width: none;
     font-weight: 600;
