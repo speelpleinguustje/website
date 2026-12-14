@@ -1,12 +1,667 @@
 <!doctype html>
-<html lang="en">
+<html>
   <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Test</title>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
     <link href="css/style.css" rel="stylesheet" />
+    <title>Speelplein Guustje - animatoren</title>
   </head>
   <body>
-    <h1>Test</h1>
+    <main id="site-root">
+      <helmet>
+        <link href="https://fonts.googleapis.com" rel="preconnect" />
+      </helmet>
+      <div class="page-container">
+        <header>
+          <nav>
+            <a class="link-top" href="#top">
+              <img
+                alt="Speelplein Guustje"
+                class="image-speelplein-guustje"
+                src="assets/illustration-1.png"
+              />
+              <span class="accent">animatoren</span>
+            </a>
+            <div class="box-rollen-inschrijven-documenten-">
+              <a class="link-rollen hover-button" href="#rollen">Rollen</a>
+              <a class="link-rollen hover-button" href="#inschrijven"
+                >Inschrijven</a
+              >
+              <a class="link-rollen hover-button" href="#documenten"
+                >Documenten</a
+              >
+              <a class="link-rollen hover-button" href="#sfeer">Sfeer</a>
+              <a class="link-rollen hover-button" href="#faq">FAQ</a>
+              <a
+                class="discord-link header-hover-button-2"
+                href="https://discord.com/invite/2fCXuBKcCC"
+                target="_blank"
+              >
+                Join de Discord
+              </a>
+            </div>
+          </nav>
+        </header>
+        <section id="top">
+          <img
+            alt=""
+            class="image-decoration"
+            src="assets/illustration-2.png"
+          />
+          <img
+            alt=""
+            class="image-decoration-2"
+            src="assets/illustration-2.png"
+          />
+          <div class="container">
+            <div class="container-2">
+              <sc-if hint-placeholder-val="{{ false }}" value="{{ isOpen }}">
+                <a class="link-inschrijven" href="#inschrijven">
+                  <span class="accent"></span>
+                  Inschrijvingen zijn open!
+                </a>
+              </sc-if>
+              <sc-if hint-placeholder-val="{{ true }}" value="{{ isClosed }}">
+                <div class="box-momenteel-zijn-de-inschrijving">
+                  <span class="accent-2"></span>
+                  Momenteel zijn de inschrijvingen afgerond!
+                </div>
+              </sc-if>
+              <h1 class="heading">
+                Inschrijven als <span class="accent-3">animator</span> en
+                hoofdanimator
+              </h1>
+              <p class="description">
+                Hier vind je alle informatie over hoe je je moet inschrijven als
+                animator op het speelplein! Bij vragen kan je altijd de Discord
+                raadplegen of Bjarne mailen (<a
+                  class="email-link top-hover-button"
+                  href="mailto:speelplein@geraardsbergen.be"
+                  >speelplein@geraardsbergen.be</a
+                >). Succes en tot binnenkort! 🦕
+              </p>
+              <div class="box-schrijf-je-in-hou-onze-discord">
+                <sc-if hint-placeholder-val="{{ false }}" value="{{ isOpen }}">
+                  <a
+                    class="link-inschrijven-2 top-hover-button-2"
+                    href="#inschrijven"
+                    >Schrijf je in</a
+                  >
+                </sc-if>
+                <sc-if hint-placeholder-val="{{ true }}" value="{{ isClosed }}">
+                  <a
+                    class="link-inschrijven-2 top-hover-button-2"
+                    href="https://discord.com/invite/2fCXuBKcCC"
+                    target="_blank"
+                    >Hou onze Discord in de gaten</a
+                  >
+                </sc-if>
+                <a class="link-rolwijzer hover-button-3" href="#rolwijzer"
+                  >Welke rol past bij mij?</a
+                >
+              </div>
+            </div>
+            <div class="container-3">
+              <div class="container-4"></div>
+              <img
+                alt="Guustje de dino met kroon"
+                class="image-guustje-de-dino-met-kroon"
+                src="assets/illustration-4.png"
+              />
+            </div>
+          </div>
+          <div class="container-5"></div>
+        </section>
+        <section id="rollen">
+          <div class="container">
+            <div class="box-speelpleinbeleid-en-rollen-de-">
+              <span class="rollen-accent">Speelpleinbeleid en rollen</span>
+              <h2 class="rollen-heading">De verschillende rollen</h2>
+            </div>
+            <p class="description">
+              Op het speelplein nemen we elk een bepaalde rol op. Animatoren
+              splitsen we op in jobstudenten en vrijwilligers. Zij hebben beiden
+              dezelfde taken. Het verschil zit in de nodige ervaring, leeftijd,
+              verloning en kwaliteitsprestatie.
+            </p>
+          </div>
+          <div class="rollen-container-2">
+            <div class="container-3">
+              <span class="accent-2">01</span>
+              <h3 class="heading-2">Stuurgroepleden</h3>
+              <p class="description-2">
+                Organiseren het speelplein samen met Bjarne (de beroepskracht),
+                praktisch en inhoudelijk.
+              </p>
+            </div>
+            <div class="container-3">
+              <span class="accent-2">02</span>
+              <h3 class="heading-2">Hoofdanimatoren</h3>
+              <p class="description-2">
+                Begeleiden een animatorenteam doorheen de week.
+              </p>
+            </div>
+            <div class="container-4">
+              <span class="accent-3">03</span>
+              <h3 class="heading-2">Animatoren</h3>
+              <p class="description-3">
+                Spelen activiteiten met de kinderen, als jobstudent of als
+                vrijwilliger.
+              </p>
+            </div>
+            <div class="container-3">
+              <span class="accent-2">04</span>
+              <h3 class="heading-2">Jeugddienst</h3>
+              <p class="description-2">Helpt je bij het inschrijven.</p>
+            </div>
+          </div>
+          <div id="rolwijzer">
+            <div class="container-5">
+              <span class="accent-4">Rolwijzer</span>
+              <h3 class="heading-3">Voor welke rol kan jij solliciteren?</h3>
+              <p class="description-4">
+                Beantwoord een paar korte vragen en je ziet meteen welke rol bij
+                jou past. Na je inschrijving zal er gekeken worden of je deze
+                rol kan opnemen. Het wilt bijvoorbeeld niet automatisch zeggen
+                dat wanneer je een attest van animator hebt, je ook zal
+                aangenomen worden als jobstudent. Dit komt allemaal ter sprake
+                in het sollicitatiegesprek.
+              </p>
+              <a
+                class="link-bekijk-het-volledige-sche hover-button"
+                href="assets/schema-rollen.png"
+                target="_blank"
+                >Bekijk het volledige schema ↗</a
+              >
+            </div>
+            <div class="container-6">
+              <sc-if hint-placeholder-val="{{ true }}" value="{{ qActive }}">
+                <div class="box-vraag-qnum-vorige">
+                  <span class="accent-5">Vraag {{ qNum }}</span>
+                  <sc-if
+                    hint-placeholder-val="{{ false }}"
+                    value="{{ canBack }}"
+                  >
+                    <button
+                      class="top-hover-button button-vorige"
+                      sc-camel-on-click="{{ qBack }}"
+                    >
+                      ← Vorige
+                    </button>
+                  </sc-if>
+                </div>
+                <p class="description-5">
+                  <sc-for as="s" hint-placeholder-count="1" list="{{ qSegs }}"
+                    ><sc-if hint-placeholder-val="{{ false }}" value="{{ s.b }}"
+                      ><strong class="strong">{{ s.t }}</strong></sc-if
+                    ><sc-if hint-placeholder-val="{{ true }}" value="{{ s.n }}"
+                      ><span>{{ s.t }}</span></sc-if
+                    ></sc-for
+                  >
+                </p>
+                <div class="box-ja-nee">
+                  <button
+                    class="button-ja hover-button-2"
+                    sc-camel-on-click="{{ qJa }}"
+                  >
+                    Ja
+                  </button>
+                  <button
+                    class="button-nee hover-button-3"
+                    sc-camel-on-click="{{ qNee }}"
+                  >
+                    Nee
+                  </button>
+                </div>
+              </sc-if>
+              <sc-if hint-placeholder-val="{{ false }}" value="{{ qDone }}">
+                <div class="container-7">
+                  <img
+                    alt=""
+                    class="image-decoration"
+                    src="assets/illustration-2.png"
+                  />
+                  <span class="accent-5">Jouw rol</span>
+                  <h4 class="h4">{{ result.title }}</h4>
+                  <p class="description-6">{{ result.text }}</p>
+                  <div class="box-bekijk-info-inschrijven-opnieu">
+                    <sc-if
+                      hint-placeholder-val="{{ false }}"
+                      value="{{ result.role }}"
+                    >
+                      <button
+                        class="button-bekijk-info-inschrijven hover-button-4"
+                        sc-camel-on-click="{{ goResult }}"
+                      >
+                        Bekijk info &amp; inschrijven ↓
+                      </button>
+                    </sc-if>
+                    <button
+                      class="hover-button-3 button-opnieuw"
+                      sc-camel-on-click="{{ qReset }}"
+                    >
+                      Opnieuw
+                    </button>
+                  </div>
+                </div>
+              </sc-if>
+            </div>
+          </div>
+          <div class="container-8">
+            <div class="container-9">
+              <div class="box-functieprofielen-komen-later-o">
+                <h3 class="heading-2">Functieprofielen</h3>
+                <span class="accent-6">Komen later online</span>
+              </div>
+              <p class="description-2">
+                De verschillende functiebeschrijvingen van de rollen op het
+                speelplein. Neem deze zeker door als je meer info wilt.
+              </p>
+              <div class="rollen-box-animatoren-hoofdanimatoren-stu">
+                <span class="accent-7">Animatoren</span>
+                <span class="accent-7">Hoofdanimatoren</span>
+                <span class="accent-7">Stuurgroep</span>
+              </div>
+            </div>
+            <div class="container-10">
+              <div class="box-functieprofielen-komen-later-o">
+                <h3 class="heading-2">Beleiden</h3>
+                <span class="accent-8">Komen later online</span>
+              </div>
+              <p class="description-3">
+                De verschillende beleiden van het speelplein. Zeker eens de
+                moeite als je nieuw bent!
+              </p>
+              <div class="rollen-box-animatoren-hoofdanimatoren-stu">
+                <span class="accent-7">Algemeen Speelpleinbeleid</span>
+                <span class="accent-7">Beleid Groot Plein</span>
+                <span class="accent-7">Beleid Kleuterplein</span>
+                <span class="accent-7">Beleid Ondersteboven</span>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="inschrijven">
+          <div class="container">
+            <div class="container-2">
+              <span class="accent">Schrijf je in!</span>
+              <h2 class="rollen-heading">Kies jouw weg naar het plein</h2>
+              <p class="description">
+                Na je inschrijving zal er gekeken worden of je deze rol kan
+                opnemen. Dit komt allemaal ter sprake in het
+                sollicitatiegesprek.
+              </p>
+            </div>
+            <div class="rollen-container-2">
+              <div
+                class="container-3 hover-div active"
+                id="vrijContainer"
+                role="button"
+                sc-camel-on-click="{{ pickVrij }}"
+                sc-camel-tab-index="0"
+              >
+                <span class="accent-2">16+</span>
+                <h3 class="heading">Vrijwilligers</h3>
+                <p class="description-2">
+                  Voor de rol van vrijwilliger is er geen ervaring vereist.
+                </p>
+                <span class="accent-3">{{ lblVrij }}</span>
+              </div>
+              <div
+                class="hover-div container-4"
+                role="button"
+                sc-camel-on-click="{{ pickJob }}"
+                id="jobContainer"
+                role="button"
+                sc-camel-tab-index="0"
+              >
+                <span class="accent-4">18+</span>
+                <h3 class="heading">Jobstudenten</h3>
+                <p class="description-3">
+                  Je voldoet aan enkele voorwaarden. Loon meestal op de 16e van
+                  de volgende maand.
+                </p>
+                <span class="accent-5">{{ lblJob }}</span>
+              </div>
+              <div
+                class="container-3 hover-div"
+                role="button"
+                id="monContainer"
+                sc-camel-on-click="{{ pickMon }}"
+                sc-camel-tab-index="0"
+              >
+                <span class="accent-2">±90%</span>
+                <h3 class="heading">Monitorstatuut</h3>
+                <p class="description-2">
+                  Je werkt al? Via dit statuut krijg je +/-90% van het
+                  jobstudentenloon.
+                </p>
+                <span class="accent-3">{{ lblMon }}</span>
+              </div>
+              <div
+                class="hover-div container-5"
+                role="button"
+                id="hoofdContainer"
+                sc-camel-on-click="{{ pickHoofd }}"
+                sc-camel-tab-index="0"
+              >
+                <img
+                  alt=""
+                  class="image-decoration"
+                  src="assets/illustration-2.png"
+                />
+                <h3 class="heading">Hoofdanimatoren</h3>
+                <p class="description-4">
+                  Je begeleidt een animatorenteam doorheen de week.
+                </p>
+                <span class="accent-6">{{ lblHoofd }}</span>
+              </div>
+            </div>
+            <div id="rol-info">
+              <div class="container-6">
+                <span class="accent-7">{{ role.tag }}</span>
+                <h3 class="heading-2">{{ role.title }}</h3>
+                <p class="description-5">{{ role.intro }}</p>
+                <sc-if
+                  hint-placeholder-val="{{ true }}"
+                  value="{{ role.hasReq }}"
+                >
+                  <div class="inschrijven-box-voorwaarden-r">
+                    <strong class="strong">Voorwaarden</strong>
+                    <ul class="list">
+                      <sc-for
+                        as="r"
+                        hint-placeholder-count="2"
+                        list="{{ role.req }}"
+                      >
+                        <li class="item">
+                          <span class="accent-8"></span>
+                          <span>{{ r }}</span>
+                        </li>
+                      </sc-for>
+                    </ul>
+                  </div>
+                </sc-if>
+                <sc-if
+                  hint-placeholder-val="{{ false }}"
+                  value="{{ role.hasTasks }}"
+                >
+                  <div class="inschrijven-box-voorwaarden-r">
+                    <strong class="strong">Taken van een animator</strong>
+                    <div class="rollen-box-animatoren-hoofdanimatoren-stu">
+                      <sc-for
+                        as="t"
+                        hint-placeholder-count="6"
+                        list="{{ tasks }}"
+                      >
+                        <span class="accent-9">{{ t }}</span>
+                      </sc-for>
+                    </div>
+                  </div>
+                </sc-if>
+              </div>
+              <div class="container-6">
+                <strong class="strong">Zo schrijf je in</strong>
+                <ol class="ol">
+                  <sc-for
+                    as="s"
+                    hint-placeholder-count="3"
+                    list="{{ role.steps }}"
+                  >
+                    <li class="item-2">
+                      <span class="accent-10">{{ s.n }}</span>
+                      <span class="accent-11">{{ s.text }}</span>
+                    </li>
+                  </sc-for>
+                </ol>
+                <sc-if
+                  hint-placeholder-val="{{ false }}"
+                  value="{{ role.note }}"
+                >
+                  <div class="box-opgelet-role-note">
+                    <strong>Opgelet!</strong> {{ role.note }}
+                  </div>
+                </sc-if>
+                <sc-if
+                  hint-placeholder-val="{{ false }}"
+                  value="{{ role.showDates }}"
+                >
+                  <div class="inschrijven-box-voorwaarden-r">
+                    <strong class="strong-2"
+                      >Bekijk alvast je beschikbare data!</strong
+                    >
+                    <div class="container-7">
+                      <div
+                        class="image-placeholder"
+                        fit="contain"
+                        id="data-vrijwilligers"
+                        placeholder="Overzicht beschikbare data"
+                        radius="18"
+                        shape="rounded"
+                      ></div>
+                    </div>
+                  </div>
+                </sc-if>
+                <sc-if hint-placeholder-val="{{ false }}" value="{{ ctaForm }}">
+                  <a
+                    class="header-hover-button-2 link-naar-het-inschrijvingsfor"
+                    href="{{ role.form }}"
+                    target="_blank"
+                    >Naar het inschrijvingsformulier ↗</a
+                  >
+                </sc-if>
+                <sc-if hint-placeholder-val="{{ false }}" value="{{ ctaSoon }}">
+                  <span class="accent-12"
+                    >Het formulier komt hier binnenkort</span
+                  >
+                </sc-if>
+                <sc-if hint-placeholder-val="{{ true }}" value="{{ isClosed }}">
+                  <div class="container-8">
+                    <strong class="strong-3"
+                      >Momenteel zijn de inschrijvingen afgerond!</strong
+                    >
+                    <span class="accent-13"
+                      >Hou onze Discord in de gaten om op de hoogte te
+                      blijven!</span
+                    >
+                    <a
+                      class="top-hover-button-2 discord-link"
+                      href="https://discord.com/invite/2fCXuBKcCC"
+                      target="_blank"
+                      >Join de Discord</a
+                    >
+                  </div>
+                </sc-if>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section id="documenten">
+          <div class="container">
+            <div class="container-2">
+              <span class="rollen-accent">Checklist</span>
+              <h2 class="heading">Welke documenten heb je nodig?</h2>
+              <div class="container-3">
+                <strong>Opgelet:</strong> het uittreksel uit het strafregister
+                kan soms 2-7 dagen duren. Doe dit zo snel mogelijk. Het attest
+                is 3 maanden geldig.
+              </div>
+            </div>
+            <ol class="ol">
+              <sc-for as="d" hint-placeholder-count="5" list="{{ docs }}">
+                <li class="item">
+                  <span class="accent">{{ d.letter }}</span>
+                  <div class="box-d-title-d-body-d-linklabel">
+                    <strong class="strong">{{ d.title }}</strong>
+                    <span class="accent-2">{{ d.body }}</span>
+                    <sc-if
+                      hint-placeholder-val="{{ false }}"
+                      value="{{ d.href }}"
+                    >
+                      <a
+                        class="link-d-linklabel"
+                        href="{{ d.href }}"
+                        target="_blank"
+                        >{{ d.linkLabel }} →</a
+                      >
+                    </sc-if>
+                  </div>
+                </li>
+              </sc-for>
+            </ol>
+          </div>
+        </section>
+        <section id="sfeer">
+          <div class="box-sfeerbeeldjes">
+            <h2 class="sfeer-heading">Sfeerbeeldjes</h2>
+            <img
+              alt=""
+              class="image-decoration"
+              src="assets/illustration-2.png"
+            />
+          </div>
+          <div class="container">
+            <div class="container-2">
+              <div
+                class="image-placeholder"
+                id="sfeer-1"
+                placeholder="Sfeerbeeld 1"
+                radius="28"
+                shape="rounded"
+              ></div>
+            </div>
+            <div class="container-3">
+              <div
+                class="image-placeholder"
+                id="sfeer-2"
+                placeholder="Sfeerbeeld 2"
+                radius="28"
+                shape="rounded"
+              ></div>
+            </div>
+            <div class="container-4">
+              <div
+                class="image-placeholder"
+                id="sfeer-3"
+                placeholder="Sfeerbeeld 3"
+                radius="28"
+                shape="rounded"
+              ></div>
+            </div>
+            <div class="container-5">
+              <div
+                class="image-placeholder"
+                id="sfeer-4"
+                placeholder="Sfeerbeeld 4"
+                radius="28"
+                shape="rounded"
+              ></div>
+            </div>
+            <div class="container-6">
+              <div
+                class="image-placeholder"
+                id="sfeer-5"
+                placeholder="Sfeerbeeld 5"
+                radius="28"
+                shape="rounded"
+              ></div>
+            </div>
+            <div class="container-7">
+              <div
+                class="image-placeholder"
+                id="sfeer-6"
+                placeholder="Sfeerbeeld 6"
+                radius="28"
+                shape="rounded"
+              ></div>
+            </div>
+          </div>
+        </section>
+        <section id="faq">
+          <div class="container">
+            <span class="rollen-accent">Vragen en info</span>
+            <h2 class="sfeer-heading">Veelvoorkomende vragen</h2>
+            <p class="description">
+              Tip: stel een vraag met een vraagteken, anders denkt Bjarne dat
+              hij niet moet antwoorden 🙃
+            </p>
+          </div>
+          <div class="inschrijven-box-voorwaarden-r">
+            <sc-for as="q" hint-placeholder-count="8" list="{{ faq }}">
+              <div class="box-q-q-q-icon-q-a">
+                <button
+                  class="button-q-q-q-icon hover-button"
+                  sc-camel-on-click="{{ q.toggle }}"
+                >
+                  <span>{{ q.q }}</span>
+                  <span class="accent">{{ q.icon }}</span>
+                </button>
+                <sc-if hint-placeholder-val="{{ false }}" value="{{ q.open }}">
+                  <p class="description-2">{{ q.a }}</p>
+                </sc-if>
+              </div>
+            </sc-for>
+          </div>
+          <button
+            class="button-alllabel hover-button-2"
+            sc-camel-on-click="{{ toggleAll }}"
+          >
+            {{ allLabel }}
+          </button>
+        </section>
+        <footer class="page-footer">
+          <div class="container">
+            <div class="container-2">
+              <img
+                alt="Speelplein Guustje"
+                class="image-speelplein-guustje"
+                src="assets/illustration-3.png"
+              />
+              <div class="inschrijven-box-voorwaarden-r">
+                <span class="accent">Contact</span>
+                <span class="accent-2"
+                  >Jeugddienst Geraardsbergen · Bjarne (beroepskracht)</span
+                >
+                <a
+                  class="email-link hover-button"
+                  href="mailto:speelplein@geraardsbergen.be"
+                  >speelplein@geraardsbergen.be</a
+                >
+              </div>
+              <div class="inschrijven-box-voorwaarden-r">
+                <span class="accent">Links</span>
+                <a
+                  class="hover-button discord-link"
+                  href="https://discord.com/invite/2fCXuBKcCC"
+                  target="_blank"
+                  >Discord</a
+                >
+                <a
+                  class="hover-button discord-link"
+                  href="https://sites.google.com/view/kalender-speelplein-guustje/homepage"
+                  target="_blank"
+                  >Kalender</a
+                >
+                <a
+                  class="hover-button discord-link"
+                  href="https://linktr.ee/Speelpleinguustje"
+                  target="_blank"
+                  >Info &amp; contact</a
+                >
+                <a class="hover-button discord-link" href="#sfeer"
+                  >Sfeerbeeldjes</a
+                >
+              </div>
+            </div>
+            <div class="container-3">
+              Speelplein Guustje · gemeentelijke speelpleinwerking van
+              Geraardsbergen
+            </div>
+          </div>
+        </footer>
+      </div>
+    </main>
+    <script defer="" src="js/site.js"></script>
   </body>
 </html>
+

@@ -1,0 +1,1465 @@
+/* latin-ext */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/figtree-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../assets/figtree-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/figtree-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../assets/figtree-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/figtree-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../assets/figtree-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/figtree-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Figtree";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("../assets/figtree-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* hebrew */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-hebrew.woff2") format("woff2");
+  unicode-range:
+    U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 500;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* hebrew */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-hebrew.woff2") format("woff2");
+  unicode-range:
+    U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 600;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+/* hebrew */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-hebrew.woff2") format("woff2");
+  unicode-range:
+    U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F;
+}
+/* latin-ext */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-ext.woff2") format("woff2");
+  unicode-range:
+    U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304,
+    U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB,
+    U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: "Fredoka";
+  font-style: normal;
+  font-weight: 700;
+  font-stretch: 100%;
+  font-display: swap;
+  src: url("../assets/fredoka-latin.woff2") format("woff2");
+  unicode-range:
+    U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC,
+    U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212,
+    U+2215, U+FEFF, U+FFFD;
+}
+
+html,
+body {
+  margin: 0;
+  background: #fff9ec;
+  color: #10302b;
+  font-family: "Figtree", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  scroll-behavior: smooth;
+}
+* {
+  box-sizing: border-box;
+}
+a {
+  color: #0e6359;
+  text-decoration: none;
+}
+a:hover {
+  color: #0a4a42;
+}
+
+.image-placeholder {
+  width: 100%;
+  height: 100%;
+  min-height: 120px;
+  background: #e3f0ec;
+  border-radius: 18px;
+  display: grid;
+  place-items: center;
+}
+.image-placeholder::after {
+  content: attr(placeholder);
+  color: #0e6359;
+  font-weight: 600;
+}
+
+/* Extracted from original inline styles. */
+main#site-root {
+  & .page-container {
+    min-height: 100vh;
+    background: #fff9ec;
+  }
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: rgba(255, 249, 236, 0.94);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid #f0e6cf;
+
+  & > nav {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 12px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  & .link-top {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  & .image-speelplein-guustje {
+    height: 44px;
+    width: auto;
+    display: block;
+  }
+  & .accent {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+    color: #10302b;
+    background: #ffcc35;
+    padding: 3px 10px;
+    border-radius: 999px;
+  }
+  & .box-rollen-inschrijven-documenten- {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    max-width: 100%;
+    scrollbar-width: none;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  & .link-rollen {
+    color: #10302b;
+    padding: 8px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  & .discord-link {
+    background: #0e6359;
+    color: #fff;
+    padding: 10px 18px;
+    border-radius: 999px;
+    margin-left: 6px;
+    white-space: nowrap;
+    flex: none;
+  }
+}
+
+section#top {
+  background: #0e6359;
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+section#top {
+  & .image-decoration {
+    position: absolute;
+    width: 120px;
+    left: -30px;
+    bottom: 40px;
+    transform: rotate(-24deg);
+    opacity: 0.9;
+    pointer-events: none;
+  }
+  & .image-decoration-2 {
+    position: absolute;
+    width: 64px;
+    right: 6%;
+    top: 36px;
+    transform: rotate(18deg);
+    pointer-events: none;
+  }
+  & .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 80px 24px 96px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+    gap: 48px;
+    align-items: center;
+    position: relative;
+  }
+  & .container-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+  & .link-inschrijven {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: #ffcc35;
+    color: #10302b;
+    padding: 8px 18px 8px 12px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 15px;
+  }
+  & .accent {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #0e6359;
+  }
+  & .box-momenteel-zijn-de-inschrijving {
+    align-self: flex-start;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    background: rgba(255, 255, 255, 0.12);
+    color: #fff;
+    padding: 8px 18px 8px 12px;
+    border-radius: 20px;
+    line-height: 1.35;
+    font-weight: 600;
+    font-size: 15px;
+    max-width: 100%;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+  }
+  & .accent-2 {
+    flex: none;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #ffcc35;
+  }
+  & .heading {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: clamp(46px, 6.6vw, 88px);
+    line-height: 0.98;
+    letter-spacing: -0.02em;
+    margin: 0;
+    text-wrap: balance;
+  }
+  & .accent-3 {
+    color: #ffcc35;
+  }
+  & .description {
+    font-size: 19px;
+    line-height: 1.6;
+    color: #d6eae5;
+    margin: 0;
+    max-width: 540px;
+    text-wrap: pretty;
+  }
+  & .email-link {
+    color: #ffcc35;
+    font-weight: 600;
+  }
+  & .box-schrijf-je-in-hou-onze-discord {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  & .link-inschrijven-2 {
+    background: #ffcc35;
+    color: #10302b;
+    padding: 16px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 17px;
+    white-space: nowrap;
+    flex: none;
+  }
+  & .link-rolwijzer {
+    color: #fff;
+    padding: 16px 28px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 17px;
+    white-space: nowrap;
+    flex: none;
+    border: 2px solid rgba(255, 255, 255, 0.5);
+  }
+  & .container-3 {
+    display: flex;
+    justify-content: center;
+    position: relative;
+  }
+  & .container-4 {
+    position: absolute;
+    width: 78%;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    background: #0a4a42;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -46%);
+  }
+  & .image-guustje-de-dino-met-kroon {
+    position: relative;
+    width: min(100%, 400px);
+    height: auto;
+    display: block;
+  }
+  & .container-5 {
+    height: 36px;
+    background: #fff9ec;
+    border-radius: 36px 36px 0 0;
+  }
+}
+
+section#rollen {
+  scroll-margin-top: max(84px, calc(150px - 8vw));
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 48px 24px 96px;
+  display: flex;
+  flex-direction: column;
+  gap: 44px;
+}
+section#rollen {
+  & .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr));
+    gap: 24px 48px;
+    align-items: end;
+  }
+  & .box-speelpleinbeleid-en-rollen-de- {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+}
+.rollen-accent {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 600;
+  color: #0e6359;
+  font-size: 18px;
+}
+.rollen-heading {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-size: clamp(36px, 4.6vw, 58px);
+  line-height: 1;
+  letter-spacing: -0.015em;
+  margin: 0;
+}
+section#rollen {
+  & .description {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #46605a;
+    margin: 0;
+    text-wrap: pretty;
+  }
+}
+.rollen-container-2 {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 16px;
+}
+section#rollen {
+  & .container-3 {
+    background: #fff;
+    border: 1px solid #f0e6cf;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  & .accent-2 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: #0e6359;
+    background: #e3f0ec;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+  & .heading-2 {
+    font-family: "Fredoka", sans-serif;
+    font-size: 26px;
+    font-weight: 600;
+    margin: 0;
+  }
+  & .description-2 {
+    margin: 0;
+    color: #46605a;
+    line-height: 1.55;
+    font-size: 16px;
+  }
+  & .container-4 {
+    background: #ffcc35;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  & .accent-3 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 15px;
+    color: #ffcc35;
+    background: #10302b;
+    align-self: flex-start;
+    padding: 4px 12px;
+    border-radius: 999px;
+  }
+  & .description-3 {
+    margin: 0;
+    color: #3b3315;
+    line-height: 1.55;
+    font-size: 16px;
+  }
+}
+
+div#rolwijzer {
+  background: #0e6359;
+  color: #fff;
+  border-radius: 32px;
+  padding: clamp(24px, 4vw, 52px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+  gap: 32px 56px;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+  scroll-margin-top: 90px;
+}
+section#rollen {
+  & .container-5 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+  }
+  & .accent-4 {
+    align-self: flex-start;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    background: #ffcc35;
+    color: #10302b;
+    padding: 5px 14px;
+    border-radius: 999px;
+  }
+  & .heading-3 {
+    font-family: "Fredoka", sans-serif;
+    font-size: clamp(32px, 3.6vw, 44px);
+    font-weight: 700;
+    margin: 0;
+    line-height: 1.02;
+  }
+  & .description-4 {
+    margin: 0;
+    color: #d6eae5;
+    line-height: 1.6;
+    font-size: 16px;
+    text-wrap: pretty;
+  }
+  & .link-bekijk-het-volledige-sche {
+    align-self: flex-start;
+    color: #ffcc35;
+    font-weight: 700;
+    border-bottom: 2px solid #ffcc35;
+    padding-bottom: 2px;
+  }
+  & .container-6 {
+    background: #0a4a42;
+    border-radius: 26px;
+    padding: clamp(20px, 3vw, 32px);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    min-height: 380px;
+    justify-content: center;
+  }
+  & .box-vraag-qnum-vorige {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+  }
+  & .accent-5 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 16px;
+    color: #ffcc35;
+  }
+  & .button-vorige {
+    all: unset;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 15px;
+    color: #d6eae5;
+  }
+  & .description-5 {
+    margin: 0;
+    background: #ffcc35;
+    color: #10302b;
+    border-radius: 22px;
+    padding: clamp(20px, 3vw, 30px);
+    font-size: clamp(19px, 1.8vw, 22px);
+    line-height: 1.45;
+    text-wrap: pretty;
+  }
+  & .strong {
+    font-weight: 700;
+  }
+  & .box-ja-nee {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+  }
+  & .button-ja {
+    all: unset;
+    box-sizing: border-box;
+    cursor: pointer;
+    text-align: center;
+    background: #fff;
+    color: #0a4a42;
+    border-radius: 999px;
+    padding: 16px;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+  }
+  & .button-nee {
+    all: unset;
+    box-sizing: border-box;
+    cursor: pointer;
+    text-align: center;
+    background: transparent;
+    color: #fff;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+    border-radius: 999px;
+    padding: 14px;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 20px;
+  }
+  & .container-7 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+  & .image-decoration {
+    height: 64px;
+    width: auto;
+  }
+  & .h4 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: clamp(30px, 3.4vw, 42px);
+    line-height: 1.05;
+    margin: 0;
+    text-wrap: balance;
+  }
+  & .description-6 {
+    margin: 0;
+    color: #d6eae5;
+    line-height: 1.55;
+    font-size: 16px;
+    max-width: 380px;
+    text-wrap: pretty;
+  }
+  & .box-bekijk-info-inschrijven-opnieu {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 6px;
+  }
+  & .button-bekijk-info-inschrijven {
+    all: unset;
+    cursor: pointer;
+    background: #ffcc35;
+    color: #10302b;
+    padding: 14px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+    white-space: nowrap;
+  }
+  & .button-opnieuw {
+    all: unset;
+    cursor: pointer;
+    color: #fff;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+    border: 2px solid rgba(255, 255, 255, 0.45);
+    white-space: nowrap;
+  }
+  & .container-8 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 16px;
+  }
+  & .container-9 {
+    background: #e3f0ec;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  & .box-functieprofielen-komen-later-o {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  & .accent-6 {
+    font-size: 13px;
+    font-weight: 700;
+    background: #fff;
+    color: #0e6359;
+    padding: 4px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+}
+.rollen-box-animatoren-hoofdanimatoren-stu {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+section#rollen {
+  & .accent-7 {
+    background: #fff;
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-weight: 600;
+    font-size: 15px;
+  }
+  & .container-10 {
+    background: #fff1c7;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  & .accent-8 {
+    font-size: 13px;
+    font-weight: 700;
+    background: #fff;
+    color: #7a5a00;
+    padding: 4px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+}
+
+section#inschrijven {
+  scroll-margin-top: max(84px, calc(150px - 8vw));
+  background: #0a4a42;
+  color: #fff;
+}
+section#inschrijven {
+  & .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 96px 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+  }
+  & .container-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    max-width: 720px;
+  }
+  & .accent {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    color: #ffcc35;
+    font-size: 18px;
+  }
+  & .description {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #c6ddd8;
+    margin: 0;
+    text-wrap: pretty;
+  }
+  & .container-3 {
+    cursor: pointer;
+    background: #0e6359;
+    color: #fff;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 270px;
+    transition: transform 0.2s ease;
+  }
+  & .accent-2 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 1;
+    color: #ffcc35;
+  }
+  & .heading {
+    font-family: "Fredoka", sans-serif;
+    font-size: 28px;
+    font-weight: 600;
+    margin: 0;
+  }
+  & .description-2 {
+    margin: 0;
+    line-height: 1.55;
+    font-size: 16px;
+    color: #d6eae5;
+    flex: 1;
+  }
+  & .accent-3 {
+    font-weight: 700;
+    color: #ffcc35;
+  }
+  & .container-4 {
+    cursor: pointer;
+    color: #10302b;
+    background: #fff9ec;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 270px;
+    transition: transform 0.2s ease;
+  }
+  & .active {
+    background-color: #ffcc35 !important;
+    color: #10302b;
+    & > .accent-2 {
+      color: #0e6359;
+    }
+    & > .description-2 {
+      color: #3b3315;
+    }
+    & > .accent-3 {
+      color: #0a4a42;
+    }
+  }
+  & .accent-4 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 54px;
+    line-height: 1;
+    color: #0e6359;
+  }
+  & .description-3 {
+    margin: 0;
+    line-height: 1.55;
+    font-size: 16px;
+    color: #3b3315;
+    flex: 1;
+  }
+  & .accent-5 {
+    font-weight: 700;
+    color: #0a4a42;
+  }
+  & .container-5 {
+    cursor: pointer;
+    background: #fff9ec;
+    color: #10302b;
+    border-radius: 28px;
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    min-height: 270px;
+    transition: transform 0.2s ease;
+  }
+  & .image-decoration {
+    height: 54px;
+    width: auto;
+    align-self: flex-start;
+  }
+  & .description-4 {
+    margin: 0;
+    line-height: 1.55;
+    font-size: 16px;
+    color: #46605a;
+    flex: 1;
+  }
+  & .accent-6 {
+    font-weight: 700;
+    color: #0e6359;
+  }
+}
+
+div#rol-info {
+  background: #fff9ec;
+  color: #10302b;
+  border-radius: 32px;
+  padding: clamp(24px, 4vw, 52px);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
+  gap: 40px 56px;
+}
+section#inschrijven {
+  & .container-6 {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+  }
+  & .accent-7 {
+    align-self: flex-start;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 15px;
+    background: #0e6359;
+    color: #ffcc35;
+    padding: 5px 14px;
+    border-radius: 999px;
+  }
+  & .heading-2 {
+    font-family: "Fredoka", sans-serif;
+    font-size: clamp(32px, 3.6vw, 44px);
+    font-weight: 700;
+    margin: 0;
+    line-height: 1;
+  }
+  & .description-5 {
+    margin: 0;
+    color: #46605a;
+    line-height: 1.6;
+    font-size: 17px;
+    text-wrap: pretty;
+  }
+}
+.inschrijven-box-voorwaarden-r {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+section#inschrijven {
+  & .strong {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+  }
+  & .list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  & .item {
+    display: grid;
+    grid-template-columns: 22px minmax(0, 1fr);
+    gap: 10px;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  & .accent-8 {
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    background: #ffcc35;
+    margin-top: 6px;
+  }
+  & .accent-9 {
+    background: #e3f0ec;
+    color: #0a4a42;
+    border-radius: 999px;
+    padding: 7px 14px;
+    font-weight: 600;
+    font-size: 14px;
+  }
+  & .ol {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+  }
+  & .item-2 {
+    display: grid;
+    grid-template-columns: 44px minmax(0, 1fr);
+    gap: 12px;
+    padding: 14px 0;
+    border-top: 1px solid #f0e6cf;
+    line-height: 1.5;
+    font-size: 16px;
+  }
+  & .accent-10 {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #0e6359;
+    color: #ffcc35;
+    display: grid;
+    place-items: center;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+  }
+  & .accent-11 {
+    padding-top: 5px;
+  }
+  & .box-opgelet-role-note {
+    background: #fff1c7;
+    border-radius: 18px;
+    padding: 16px 18px;
+    font-size: 15px;
+    line-height: 1.55;
+    color: #3b3315;
+  }
+  & .strong-2 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+  }
+  & .container-7 {
+    aspect-ratio: 16/10;
+    width: 100%;
+  }
+  & .link-naar-het-inschrijvingsfor {
+    align-self: flex-start;
+    background: #0e6359;
+    color: #fff;
+    padding: 16px 26px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+  & .accent-12 {
+    align-self: flex-start;
+    background: #e3f0ec;
+    color: #0a4a42;
+    padding: 14px 22px;
+    border-radius: 999px;
+    font-weight: 700;
+    font-size: 16px;
+  }
+  & .container-8 {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: #0e6359;
+    color: #fff;
+    border-radius: 22px;
+    padding: 20px 22px;
+  }
+  & .strong-3 {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 19px;
+  }
+  & .accent-13 {
+    color: #d6eae5;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  & .discord-link {
+    align-self: flex-start;
+    background: #ffcc35;
+    color: #10302b;
+    padding: 12px 20px;
+    border-radius: 999px;
+    font-weight: 700;
+    white-space: nowrap;
+  }
+}
+
+section#documenten {
+  scroll-margin-top: max(84px, calc(150px - 8vw));
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 96px 24px;
+}
+section#documenten {
+  & .container {
+    background: #fff;
+    border: 1px solid #f0e6cf;
+    border-radius: 36px;
+    padding: clamp(28px, 5vw, 60px);
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr));
+    gap: 40px 56px;
+  }
+  & .container-2 {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+  & .heading {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: clamp(32px, 3.8vw, 48px);
+    line-height: 1.02;
+    margin: 0;
+  }
+  & .container-3 {
+    background: #fff1c7;
+    border-radius: 20px;
+    padding: 18px 20px;
+    font-size: 16px;
+    line-height: 1.55;
+    color: #3b3315;
+    margin-top: 8px;
+  }
+  & .ol {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+  }
+  & .item {
+    display: grid;
+    grid-template-columns: 48px minmax(0, 1fr);
+    gap: 14px;
+    padding: 18px 0;
+    border-top: 1px solid #f0e6cf;
+  }
+  & .accent {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #0e6359;
+    color: #ffcc35;
+    display: grid;
+    place-items: center;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+  }
+  & .box-d-title-d-body-d-linklabel {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-top: 2px;
+  }
+  & .strong {
+    font-size: 17px;
+  }
+  & .accent-2 {
+    color: #46605a;
+    font-size: 15px;
+    line-height: 1.5;
+  }
+  & .link-d-linklabel {
+    font-weight: 600;
+    font-size: 15px;
+  }
+}
+
+section#sfeer {
+  scroll-margin-top: max(84px, calc(150px - 8vw));
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px 112px;
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+section#sfeer {
+  & .box-sfeerbeeldjes {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+}
+.sfeer-heading {
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-size: clamp(36px, 4.6vw, 58px);
+  line-height: 1;
+  margin: 0;
+}
+section#sfeer {
+  & .image-decoration {
+    height: 56px;
+    width: auto;
+    transform: rotate(12deg);
+  }
+  & .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 16px;
+  }
+  & .container-2 {
+    aspect-ratio: 4/3;
+    transform: rotate(-1.5deg);
+  }
+  & .container-3 {
+    aspect-ratio: 4/3;
+    transform: rotate(1deg);
+  }
+  & .container-4 {
+    aspect-ratio: 4/3;
+    transform: rotate(-0.5deg);
+  }
+  & .container-5 {
+    aspect-ratio: 4/3;
+    transform: rotate(0.8deg);
+  }
+  & .container-6 {
+    aspect-ratio: 4/3;
+    transform: rotate(-1deg);
+  }
+  & .container-7 {
+    aspect-ratio: 4/3;
+    transform: rotate(1.4deg);
+  }
+}
+
+section#faq {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 0 24px 112px;
+  scroll-margin-top: max(84px, calc(150px - 8vw));
+  display: flex;
+  flex-direction: column;
+  gap: 32px;
+}
+section#faq {
+  & .container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    align-items: center;
+  }
+  & .description {
+    font-size: 17px;
+    line-height: 1.6;
+    color: #46605a;
+    margin: 0;
+    max-width: 560px;
+  }
+  & .box-q-q-q-icon-q-a {
+    background: #fff;
+    border: 1px solid #f0e6cf;
+    border-radius: 22px;
+    overflow: hidden;
+  }
+  & .button-q-q-q-icon {
+    all: unset;
+    box-sizing: border-box;
+    cursor: pointer;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 24px;
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    font-size: 19px;
+    color: #10302b;
+  }
+  & .accent {
+    flex: none;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: #ffcc35;
+    display: grid;
+    place-items: center;
+    font-size: 22px;
+    line-height: 1;
+    color: #10302b;
+  }
+  & .description-2 {
+    margin: 0;
+    padding: 0 24px 22px;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #46605a;
+    text-wrap: pretty;
+  }
+  & .button-alllabel {
+    all: unset;
+    cursor: pointer;
+    align-self: center;
+    font-weight: 700;
+    color: #0e6359;
+    border-bottom: 2px solid #ffcc35;
+    padding-bottom: 2px;
+  }
+}
+footer {
+  background: #0e6359;
+  color: #fff;
+  & .container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 72px 24px 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+  }
+  & .container-2 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+    gap: 40px;
+    align-items: start;
+  }
+  & .image-speelplein-guustje {
+    width: 220px;
+    height: auto;
+    display: block;
+  }
+  & .accent {
+    font-family: "Fredoka", sans-serif;
+    font-weight: 600;
+    color: #ffcc35;
+    font-size: 17px;
+  }
+  & .accent-2 {
+    color: #d6eae5;
+    line-height: 1.5;
+  }
+  & .email-link {
+    color: #fff;
+    font-weight: 600;
+  }
+  & .discord-link {
+    color: #fff;
+  }
+  & .container-3 {
+    border-top: 1px solid rgba(255, 255, 255, 0.18);
+    padding-top: 24px;
+    font-size: 14px;
+    color: #b5d3cd;
+  }
+}
+
+/* Original hover effects, now CSS-only. */
+header {
+  & .hover-button:hover {
+    background: #f3ead3;
+    color: #10302b;
+  }
+}
+.header-hover-button-2:hover {
+  background: #0a4a42;
+  color: #fff;
+}
+.top-hover-button:hover {
+  color: #fff;
+}
+.top-hover-button-2:hover {
+  background: #fff;
+  color: #10302b;
+}
+section#top {
+  & .hover-button-3:hover {
+    border-color: #fff;
+    color: #fff;
+    background: rgba(255, 255, 255, 0.08);
+  }
+}
+section#rollen {
+  & .hover-button:hover {
+    color: #fff;
+    border-color: #fff;
+  }
+  & .hover-button-2:hover {
+    background: #fff1c7;
+  }
+  & .hover-button-3:hover {
+    border-color: #fff;
+  }
+  & .hover-button-4:hover {
+    background: #fff;
+  }
+}
+section#inschrijven {
+  & .hover-div:hover {
+    transform: translateY(-6px);
+  }
+}
+section#faq {
+  & .hover-button:hover {
+    color: #0e6359;
+  }
+  & .hover-button-2:hover {
+    color: #0a4a42;
+  }
+}
+footer {
+  & .hover-button:hover {
+    color: #ffcc35;
+  }
+}
