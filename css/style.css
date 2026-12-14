@@ -234,6 +234,7 @@ a:hover {
   border-radius: 18px;
   display: grid;
   place-items: center;
+  object-fit: cover;
 }
 .image-placeholder::before {
   content: attr(alt);
