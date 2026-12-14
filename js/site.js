@@ -1,4 +1,5 @@
 // Vanilla JavaScript: original site data and decision logic, no frameworks.
+const inschrijvingenOpen = false;
 
 class Component {
   props = { status: "afgerond", formVrijwilligers: "", formJobstudenten: "https://docs.google.com/forms/d/e/1FAIpQLSdb01nwvJUAFi8FPJzooMYMgLxGKt-Q92pD0YsfhHsfatEQzw/viewform?usp=header", formMonitorstatuut: "https://docs.google.com/forms/d/e/1FAIpQLSeWSXdzpwoJvf00DYk-O71hROn1I_KKhr6JSfR6aOarOjxOCw/viewform?usp=header", formHoofdanimatoren: "" };
@@ -78,9 +79,9 @@ class Component {
         note: '', showDates: false, form: p.formMonitorstatuut ?? 'https://docs.google.com/forms/d/e/1FAIpQLSeWSXdzpwoJvf00DYk-O71hROn1I_KKhr6JSfR6aOarOjxOCw/viewform?usp=header'
       },
       hoofd: {
-        tag: 'Hoofdanimatoren', title: 'Hoofdanimator worden', intro: 'Hoofdanimatoren begeleiden een animatorenteam doorheen de week. Per plein sta je per week met ongeveer 11 animatoren en 2 hoofdanimatoren.',
-        hasReq: false, req: [], hasTasks: false,
-        steps: steps(['Vul het inschrijvingsformulier voor hoofdanimatoren in.', 'Na je inschrijving wordt gekeken of je deze rol kan opnemen. Dit komt ter sprake in het sollicitatiegesprek.']),
+        tag: 'Hoofdanimatoren', title: 'Hoofdanimator worden', intro: 'Hoofdanimatoren begeleiden een animatorenteam doorheen de week. Per plein sta je per week met ongeveer 11 animatoren en 2 hoofdanimatoren. De hoofdanimatoren worden uitgekozen door de hoofdanimatoren van de stuurgroep. Cursisten van de hoofdanimatorenstage kunnen contact opnemen met Bjarne via speelplein@geraardsbergen.be',
+        hasReq: true, req: ['Je wordt of bent dit jaar minimum 18 jaar.', 'Je hebt een animatorcursus gevolgd, of', 'je bent of wordt leiding in een jeugdbeweging (of je was het), of', 'je studeert voor een pedagogisch diploma (hoger onderwijs) of hebt deze al behaald, of', 'je hebt aanzienlijke en aantoonbare ervaring met de doelgroep.'], hasTasks: false,
+        steps: steps(['Maak een profiel aan op Give A Day. De link vind je in de Discord.', 'Vul de fiche voor hoofdanimatoren in, die je van Bjarne ontvangen hebt.', 'E-mail je fiche naar speelplein@geraardsbergen.be']),
         note: '', showDates: false, form: p.formHoofdanimatoren ?? ''
       }
     };
@@ -131,6 +132,7 @@ class Component {
 }
 
 const app = new Component();
+app.props.status = inschrijvingenOpen ? "open" : "afgerond";
 const root = document.querySelector('#site-root');
 const source = root.cloneNode(true);
 function lookup(expr, scope) {
