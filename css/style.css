@@ -289,12 +289,13 @@ header {
     display: flex;
     align-items: center;
     gap: 4px;
-    flex-wrap: nowrap;
+    flex-wrap: wrap;
     overflow-x: auto;
     max-width: 100%;
     scrollbar-width: none;
     font-weight: 600;
     font-size: 15px;
+    justify-content: space-evenly;
   }
   & .link-rollen {
     color: #10302b;
@@ -319,6 +320,12 @@ section#top {
   position: relative;
   overflow: hidden;
 }
+
+@media screen and (max-width: 480px) {
+  .image-decoration-2 {
+    display: none;
+  }
+}
 section#top {
   & .image-decoration {
     position: absolute;
@@ -337,6 +344,7 @@ section#top {
     transform: rotate(18deg);
     pointer-events: none;
   }
+
   & .container {
     max-width: 1200px;
     margin: 0 auto;
@@ -744,7 +752,6 @@ section#rollen {
     border-radius: 999px;
     font-weight: 700;
     font-size: 16px;
-    white-space: nowrap;
   }
   & .button-opnieuw {
     all: unset;
