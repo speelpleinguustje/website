@@ -113,6 +113,7 @@ class Component {
       goResult: () => {
         if (!result || !result.role) return;
         this.setState({ role: result.role });
+        this.pick(result.role)
         setTimeout(() => { const el = document.getElementById('rol-info'); if (el) window.scrollTo({ top: el.getBoundingClientRect().top + window.scrollY - ((document.querySelector('header') || {}).offsetHeight || 70) - 16, behavior: 'smooth' }); }, 30);
       },
       isOpen, isClosed: !isOpen, docs: this.docs, tasks: this.tasks, role,
