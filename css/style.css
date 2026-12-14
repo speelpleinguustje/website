@@ -235,8 +235,8 @@ a:hover {
   display: grid;
   place-items: center;
 }
-.image-placeholder::after {
-  content: attr(placeholder);
+.image-placeholder::before {
+  content: attr(alt);
   color: #0e6359;
   font-weight: 600;
 }
