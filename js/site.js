@@ -7,7 +7,7 @@ class Component {
   state = { open: 0, role: 'vrij', showAll: false, node: 'q1', hist: [] };
   qNodes = {
     q1: { seg: [['Word of ben je '], ['minstens 16 jaar', 1], [' in het jaar van de vakantie waarin je wilt staan?']], ja: 'q2', nee: 'deelnemer' },
-    q2: { seg: [['Heb je reeds '], ['vast werk', 1], [', ben je '], ['minstens 18 jaar', 1], [' en heb je '], ['relevante ervaring', 1], [' met kinderen (door je job, attest, ervaring, ...)?']], ja: 'mon', nee: 'q3' },
+    q2: { seg: [['Werk je al als '], ['reguliere werknemer', 1], [' (dus niet als jobstudent), ben je '], ['minstens 18 jaar', 1], [' en heb je '], ['relevante ervaring', 1], [' met kinderen (door je job, attest, ervaring, ...)?']], ja: 'mon', nee: 'q3' },
     q3: { seg: [['Word of ben je '], ['minstens 18 jaar', 1], [' in het jaar van de vakantie waarin je wilt staan en ben je nog '], ['leerling/student', 1], ['?']], ja: 'q4', nee: 'vrij' },
     q4: { seg: [['Heb je een '], ['attest', 1], [' van animator, hoofdanimator of instructor? (Volledige cursus + stage afgerond)']], ja: 'job', nee: 'q5' },
     q5: { seg: [['Zit je in een '], ['jeugdbeweging', 1], [' of heb je '], ['aanzienlijke (en aantoonbare) ervaring', 1], [' in het jeugdwerk?']], ja: 'job', nee: 'q6' },
