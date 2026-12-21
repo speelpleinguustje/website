@@ -15,7 +15,7 @@ class Component {
   };
   qResults = {
     deelnemer: { title: 'Je bent nog welkom op het speelplein als deelnemer!', text: 'Animator worden kan vanaf het jaar waarin je 16 jaar wordt.', role: '' },
-    mon: { title: 'Monitorstatuut', text: 'Je kan als (hoofd)animator staan via het monitorstatuut. Je krijgt +/-90% van het jobstudentenloon.', role: 'mon' },
+    mon: { title: 'Monitorstatuut (18+)', text: 'Je kan als (hoofd)animator staan via het monitorstatuut. Je krijgt +/-90% van het jobstudentenloon.', role: 'mon' },
     vrij: { title: 'Vrijwilliger (16+)', text: 'Je kan aan de slag als animator (vrijwilliger). Er is geen ervaring vereist.', role: 'vrij' },
     job: { title: 'Jobstudent (18+)', text: 'Je kan solliciteren als animator (jobstudent). Of je deze rol kan opnemen, komt ter sprake in het sollicitatiegesprek.', role: 'job' }
   };
@@ -77,7 +77,7 @@ class Component {
         form: 'https://docs.google.com/forms/d/e/1FAIpQLSccIjAy9wRMy0ZHh_bGUJakLu_PEZEAvrKstZmC40fdU7iicQ/viewform'
       },
       mon: {
-        tag: 'Monitorstatuut', title: 'Werk je al? Kom toch spelen!', intro: 'Werk je al, dan kan je alsnog staan als (hoofd)animator. Hiervoor hanteren we het monitorstatuut (artikel 17). Via dit statuut zal je +/-90% van het jobstudentenloon krijgen, omdat een deel naar de RSZ gaat. Ideaal voor een werkende leerkracht bijvoorbeeld!',
+        tag: 'Monitorstatuut (18+)', title: 'Werk je al? Kom toch spelen!', intro: 'Werk je al, dan kan je alsnog staan als (hoofd)animator. Hiervoor hanteren we het monitorstatuut (artikel 17). Via dit statuut zal je +/-90% van het jobstudentenloon krijgen, omdat een deel naar de RSZ gaat. Ideaal voor een werkende leerkracht bijvoorbeeld!',
         hasReq: false, req: [], hasTasks: false,
         steps: steps(['Vul het formulier voor het monitorstatuut in.', 'Bij vragen over je situatie kan je terecht bij de jeugddienst.']),
         note: '',
