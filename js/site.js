@@ -64,19 +64,25 @@ class Component {
         tag: 'Vrijwilligers (16+)', title: 'Animator als vrijwilliger', intro: 'Ben jij minstens 16 jaar oud of word je dit schooljaar 16 jaar en droom je ervan de paas- en zomervakantie door te brengen met een groep enthousiaste kinderen en leuke mensen? Word dan animator (vrijwilliger) bij Speelplein Guustje!',
         hasReq: true, req: ['Je moet dit jaar (het jaar dat je staat op het speelplein) minstens 16 jaar worden.', 'Er is geen ervaring vereist. Je kan je levenservaring gebruiken als argument.'], hasTasks: true,
         steps: steps(['Vul het inschrijvingsformulier in.', 'Maak een profiel aan op Give A Day. De link vind je in de Discord.', 'Join de Discord: hier verspreiden we alle concrete informatie.']),
-        note: 'Ondersteboven is er in de paasvakantie enkel in week 1! In de zomer gaan alle pleinen door.', showDates: true, form: p.formVrijwilligers ?? ''
+        note: 'Ondersteboven is er in de paasvakantie enkel in week 1! In de zomer gaan alle pleinen door.',
+        showDates: true,
+        form: 'https://docs.google.com/forms/d/e/1FAIpQLSfm5ns3P98yWkpVSVM2PdPUifRUfeaelJ7-wnjZzeuZmYHe4g/viewform'
       },
       job: {
         tag: 'Jobstudenten (18+)', title: 'Animator als jobstudent', intro: 'Als animator (jobstudent) heb je dezelfde verantwoordelijkheden als een animator (vrijwilliger), maar voor deze functie hebben we hogere verwachtingen van jou.',
         hasReq: true, req: ['Je wordt of bent dit jaar minimum 18 jaar.', 'Je hebt een animatorcursus gevolgd, of', 'je bent of wordt leiding in een jeugdbeweging (of je was het), of', 'je studeert voor een pedagogisch diploma (hoger onderwijs) of hebt deze al behaald, of', 'je hebt aanzienlijke en aantoonbare ervaring met de doelgroep.'], hasTasks: true,
         steps: steps(['Verzamel alle documenten uit de checklist hieronder.', 'Vul het inschrijvingsformulier in en dien alle gevraagde documenten in.', 'Daarna krijg je al dan niet een uitnodiging om op gesprek te komen.']),
-        note: '', showDates: false, form: p.formJobstudenten ?? 'https://docs.google.com/forms/d/e/1FAIpQLSdb01nwvJUAFi8FPJzooMYMgLxGKt-Q92pD0YsfhHsfatEQzw/viewform?usp=header'
+        note: '',
+        showDates: false,
+        form: 'https://docs.google.com/forms/d/e/1FAIpQLSccIjAy9wRMy0ZHh_bGUJakLu_PEZEAvrKstZmC40fdU7iicQ/viewform'
       },
       mon: {
         tag: 'Monitorstatuut', title: 'Werk je al? Kom toch spelen!', intro: 'Werk je al, dan kan je alsnog staan als (hoofd)animator. Hiervoor hanteren we het monitorstatuut (artikel 17). Via dit statuut zal je +/-90% van het jobstudentenloon krijgen, omdat een deel naar de RSZ gaat. Ideaal voor een werkende leerkracht bijvoorbeeld!',
         hasReq: false, req: [], hasTasks: false,
         steps: steps(['Vul het formulier voor het monitorstatuut in.', 'Bij vragen over je situatie kan je terecht bij de jeugddienst.']),
-        note: '', showDates: false, form: p.formMonitorstatuut ?? 'https://docs.google.com/forms/d/e/1FAIpQLSeWSXdzpwoJvf00DYk-O71hROn1I_KKhr6JSfR6aOarOjxOCw/viewform?usp=header'
+        note: '',
+        showDates: false,
+        form: 'https://docs.google.com/forms/d/e/1FAIpQLSev65eeQeAOz7nT5RYW6aMLweH29nwL_5em0qepAXUzEJY6fg/viewform'
       },
       hoofd: {
         tag: 'Hoofdanimatoren', title: 'Hoofdanimator worden', intro: 'Hoofdanimatoren begeleiden een animatorenteam doorheen de week. Per plein sta je per week met ongeveer 11 animatoren en 2 hoofdanimatoren. De hoofdanimatoren worden uitgekozen door de hoofdanimatoren van de stuurgroep. Cursisten van de hoofdanimatorenstage kunnen contact opnemen met Bjarne via speelplein@geraardsbergen.be',
