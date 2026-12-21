@@ -132,11 +132,15 @@
   flex-direction: row;
   gap: 60px;
   align-items: center;
+  justify-content: space-between;
 }
 
 div.plein-tekst {
   width: 100%;
   max-width: 640px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
 }
 
 .plein-tekst h2 {
@@ -204,6 +208,14 @@ div.plein-tekst {
   flex-direction: row-reverse;
 }
 
-.reverse > .plein-layout > .plein-tekst > h2 {
+.reverse > .plein-layout > .plein-tekst {
   text-align: right;
+  align-items: end;
+}
+
+.beleid-pill {
+  border-radius: 100rem;
+  background-color: var(--plein-licht);
+  padding: 0.5rem 1rem;
+  color: var(--plein-kleur);
 }
