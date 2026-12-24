@@ -196,6 +196,7 @@ div.plein-tekst {
 
 .plein-gallery {
   max-width: 640px;
+  margin: auto;
 }
 
 .plein-video {
