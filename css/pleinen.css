@@ -1,11 +1,12 @@
 /* Pagina-specifiek: bestaande css/style.css hoeft niet aangepast te worden. */
 .pleinen-wrap {
-  max-width: 1400px;
+  max-width: 1200px;
   margin: auto;
   padding: 0 24px;
   display: flex;
   flex-direction: column;
 }
+
 .pleinen-tag {
   align-self: flex-start;
   background: #ffcc35;
@@ -14,23 +15,28 @@
   border-radius: 999px;
   font-weight: 700;
 }
+
 .pleinen-intro {
   padding: 75px 0 85px;
 }
+
 .pleinen-intro-heading {
   max-width: 730px;
   margin: 0 auto 32px;
   text-align: center;
 }
+
 .pleinen-intro-heading h2 {
   margin: 12px 0 20px;
 }
+
 .pleinen-intro-heading p,
 .pleinen-overzicht p {
   color: #46605a;
   line-height: 1.6;
   font-size: 17px;
 }
+
 .pleinen-video {
   max-width: 900px;
   aspect-ratio: 16/9;
@@ -40,6 +46,7 @@
   border-radius: 32px;
   overflow: hidden;
 }
+
 .pleinen-video-video {
   height: 100%;
   display: flex;
@@ -50,10 +57,12 @@
   text-align: center;
   color: #0e6359;
 }
+
 .pleinen-video-video strong {
   font-family: Fredoka, sans-serif;
   font-size: clamp(22px, 4vw, 32px);
 }
+
 .play-icon {
   display: grid;
   place-items: center;
@@ -64,19 +73,23 @@
   color: #10302b;
   font-size: 27px;
 }
+
 .pleinen-overzicht {
   padding: 76px 0 90px;
   background: #fff1c7;
 }
+
 .pleinen-overzicht h2 {
   margin: 10px 0 32px;
 }
+
 .pleinen-kaarten {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 18px;
 }
+
 .plein-kaart {
   flex-grow: 1;
   background: #fff;
@@ -89,43 +102,53 @@
   color: #10302b;
   transition: transform 0.2s;
 }
+
 .plein-kaart:hover {
   transform: translateY(-5px);
   color: #10302b;
 }
-.plein-kaart > span,
+
+.plein-kaart>span,
 .plein-kaart b {
   color: var(--plein-kleur);
   font-weight: 800;
 }
+
 .plein-kaart h3 {
   font-family: Fredoka, sans-serif;
   font-size: clamp(26px, 3vw, 34px);
   margin: 0;
 }
+
 .plein-kaart p {
   margin: 0;
   flex: 1;
 }
+
 .groen {
   --plein-kleur: #237a4a;
   --plein-licht: #e6f3e9;
 }
+
 .rood {
   --plein-kleur: #bf3f46;
   --plein-licht: #ffedec;
 }
+
 .blauw {
   --plein-kleur: #256cb2;
   --plein-licht: #e9f2ff;
 }
+
 .plein-detail {
   padding: 90px 0;
   scroll-margin-top: 85px;
 }
+
 .plein-detail:nth-of-type(even) {
   background: #fffdf7;
 }
+
 .plein-layout {
   display: flex;
   flex-wrap: wrap;
@@ -137,7 +160,7 @@
 
 div.plein-tekst {
   width: 100%;
-  max-width: 640px;
+  max-width: 800px;
   display: flex;
   flex-direction: column;
   align-items: start;
@@ -149,15 +172,18 @@ div.plein-tekst {
   line-height: 1;
   margin: 22px 0 28px;
 }
+
 .plein-dot {
   color: var(--plein-kleur);
 }
+
 .plein-tekst p {
   color: #46605a;
   font-size: 17px;
   line-height: 1.7;
   text-align: justify;
 }
+
 .plein-pill {
   display: inline-block;
   background: var(--plein-licht);
@@ -167,48 +193,55 @@ div.plein-tekst {
   font-family: Fredoka, sans-serif;
   font-weight: 700;
 }
+
 .plein-gallery {
-  width: 100%;
   max-width: 640px;
 }
+
 .plein-video {
   border-radius: 24px;
   background: var(--plein-licht);
   color: var(--plein-kleur);
-  width: 100%;
-  height: auto;
+  max-height: 400px;
+  aspect-ratio: 9/16;
 }
 
 @media (max-width: 760px) {
+
   .pleinen-kaarten,
   .plein-layout {
     grid-template-columns: 1fr;
   }
+
   .plein-layout {
     gap: 30px;
   }
+
   .plein-detail.rood .plein-tekst {
     order: 0;
   }
+
   .plein-detail {
     padding: 60px 0;
   }
+
   .pleinen-intro,
   .pleinen-overzicht {
     padding: 55px 0;
   }
 }
+
 @media (prefers-reduced-motion: reduce) {
   .plein-kaart {
     transition: none;
   }
 }
 
-.reverse > .plein-layout {
+.reverse>.plein-layout {
   flex-direction: row-reverse;
 }
 
-.reverse > .plein-layout > .plein-tekst {
+.reverse>.plein-layout>.plein-tekst {
   text-align: right;
   align-items: end;
 }
