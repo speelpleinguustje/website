@@ -173,6 +173,13 @@ div.plein-tekst {
   margin: 22px 0 28px;
 }
 
+.plein-tekst h3 {
+  font-family: Fredoka, sans-serif;
+  font-size: clamp(30px, 3vw, 50px);
+  line-height: 1;
+  margin: 22px 0 12px;
+}
+
 .plein-dot {
   color: var(--plein-kleur);
 }
