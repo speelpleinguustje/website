@@ -73,7 +73,7 @@ class Component {
         hasReq: true, req: ['Je wordt of bent dit jaar minimum 18 jaar.', 'Je hebt een animatorcursus gevolgd, of', 'je bent of wordt leiding in een jeugdbeweging (of je was het), of', 'je studeert voor een pedagogisch diploma (hoger onderwijs) of hebt deze al behaald, of', 'je hebt aanzienlijke en aantoonbare ervaring met de doelgroep.'], hasTasks: true,
         steps: steps(['Verzamel alle documenten uit de checklist hieronder.', 'Vul het inschrijvingsformulier in en dien alle gevraagde documenten in.', 'Daarna krijg je al dan niet een uitnodiging om op gesprek te komen.']),
         note: '',
-        showDates: false,
+        showDates: true,
         form: 'https://docs.google.com/forms/d/e/1FAIpQLSccIjAy9wRMy0ZHh_bGUJakLu_PEZEAvrKstZmC40fdU7iicQ/viewform'
       },
       mon: {
@@ -81,7 +81,7 @@ class Component {
         hasReq: false, req: [], hasTasks: false,
         steps: steps(['Vul het formulier voor het monitorstatuut in.', 'Bij vragen over je situatie kan je terecht bij de jeugddienst.']),
         note: '',
-        showDates: false,
+        showDates: true,
         form: 'https://docs.google.com/forms/d/e/1FAIpQLSev65eeQeAOz7nT5RYW6aMLweH29nwL_5em0qepAXUzEJY6fg/viewform'
       },
       hoofd: {
