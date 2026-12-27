@@ -253,3 +253,11 @@ div.plein-tekst {
   padding: 0.5rem 1rem;
   color: var(--plein-kleur);
 }
+
+.image-guustje-de-dino-met-kroon {
+  width: min(100%, 530px) !important;
+}
+
+.container-4 {
+  width: 60% !important;
+}
